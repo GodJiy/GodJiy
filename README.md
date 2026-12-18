@@ -28,23 +28,44 @@ systems programming and application security.
 - Application Security
 - Systems Programming
 - Computer Networks
+- Security Event Analysis
 - Software Testing & CI/CD
 
 ## Projects
 
 | Project | Language | Status |
 | --- | --- | --- |
-| Log Analyzer | Python | v0.1.0 — Private |
+| Log Analyzer | Python | v0.4.0 — Active Development · Private |
 | File Integrity Monitor | C++ | Planned |
 
 ### Log Analyzer
 
-A CLI tool for application log analysis,
-event filtering and JSON report generation.
+A modular CLI-based security log analysis tool with
+multi-format parsing, rule-based threat detection
+and time-based event correlation.
 
-- 13 automated tests
+![Version](https://img.shields.io/badge/version-v0.4.0-blue)
+![Tests](https://img.shields.io/badge/tests-127%20passed-brightgreen)
+![CI](https://img.shields.io/badge/CI-passing-brightgreen)
+
+**Key Features**
+
+- Multi-format parsing: Plain Text, JSONL and HTTP access logs
+- Rule-based security event detection
+- Time-based event correlation using sliding windows
+- UTC timestamp normalization
+- Alert deduplication and cross-file analysis
+- Structured JSON reports
+
+**Engineering & Quality**
+
+- 127 automated unit and integration test cases
 - GitHub Actions CI
-- Versioned releases
+- Modular architecture
+- Versioned releases and changelog
+- Backward compatibility testing
+
+**Next milestone:** v0.5.0 — SQLite Persistent Storage
 
 ---
 
