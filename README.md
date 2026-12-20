@@ -16,7 +16,7 @@ systems programming and application security.
 
 ## Tech Stack
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Luau](https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=lua&logoColor=white)
@@ -51,7 +51,7 @@ time-based event correlation and persistent SQLite storage.
 ![Version](https://img.shields.io/badge/version-v0.5.0-blue)
 ![Tests](https://img.shields.io/badge/tests-250%20passed-brightgreen)
 ![Storage](https://img.shields.io/badge/storage-SQLite-003B57)
-![CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF)
+![CI](https://img.shields.io/badge/CI-passing-brightgreen)
 
 **Key Features**
 
